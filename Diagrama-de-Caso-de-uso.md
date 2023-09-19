@@ -1,3 +1,3 @@
 # Diagrama de caso de uso
-![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/507719ae-d3d1-4086-a365-5075fa5cfca0)
+![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/df1c4711-c06a-453f-a247-a580d934d0f3)
 
