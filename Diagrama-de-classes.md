@@ -1,1 +1,1 @@
-![9D5F236A-382F-41B5-8273-3C3978267D2E](https://github.com/eduardomarui/SOLUSAUDE/assets/114262770/09884fc6-28c0-435f-ace3-685d079f0836)
+<img width="1175" alt="FBC51899-B551-42AF-B7B2-D144563CF9A2" src="https://github.com/eduardomarui/SOLUSAUDE/assets/114262770/fc384367-5187-4892-a02c-d186d6922696">
