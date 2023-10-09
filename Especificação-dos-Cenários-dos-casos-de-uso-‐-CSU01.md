@@ -1,2 +1,2 @@
-![1](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/98c02157-97f5-406e-994d-bc4832f909f9)
-![2](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/363fbe7c-da0e-49bc-bfd6-7b81fa1bb55e)
+![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/835c698c-4485-4b2b-8aae-3ba22d23daac)
+![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/1c33afc6-d039-460f-99ab-d0364e48c71c)
