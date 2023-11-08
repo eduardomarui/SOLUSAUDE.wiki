@@ -1,3 +1,3 @@
 CSU1 - Eduardo Marui de Camargo
-![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/776bb356-415b-4cf1-ab79-720d6af4800c)
-![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/847a69be-be37-45f5-9be7-6c151b959fd3)
+![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/32ba0e63-e5c9-4cbb-a5cb-0bcd6c84b388)
+![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/c718366c-06fa-4f46-849d-9c46f54ee794)
