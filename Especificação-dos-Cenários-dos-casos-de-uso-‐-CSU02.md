@@ -1,3 +1,3 @@
 CSU02 - Vitor dos Santos Souza
-![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/152ce5f0-40d9-44a0-9c1a-0c70b5d8b863)
-![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/279f3ddd-ff8f-4f57-b43e-441da8173a10)
+![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/123ce0f9-51d0-42b0-8c1f-49ed19294e65)
+![download](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/beaa0580-8c21-48f7-a071-f8bd6114697e)
