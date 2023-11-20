@@ -3,4 +3,4 @@ Caso de Uso Afiliar-se ao serviço - Eduardo Marui de Camargo
 
 Caso de Uso Agendamento de Consulta - Vitor dos Santos Souza
 
-![63A4A516-0E74-4F68-BDCD-4086F0DBA29F_1_201_a](https://github.com/eduardomarui/SOLUSAUDE/assets/114262770/370fd1cf-f779-47f3-8bc7-b61146e5b831)
+![Diagrama de Sequência](https://github.com/eduardomarui/SOLUSAUDE/assets/114262770/909bfb21-2a6b-4f9c-bb92-5f3d1530ecab)
