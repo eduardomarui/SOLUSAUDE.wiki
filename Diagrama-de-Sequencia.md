@@ -1,8 +1,15 @@
 Para o CSU01(Eduardo Marui de Camargo):
 
+INVÉS DO EMAIL NOTIFICADOR 
+FORMULARIO NAO EH OBJETO E SIM O QUE ESTA POR TRAS DELE 
+VERIFICAR SE TEM API OU OUTRA ENTIDADE QUE VALIDA CREDENCIAIS (DATA SUS??)
+
 ![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/e3d78a04-c811-4ef2-a048-38dd31f80345)
 
 Para o CSU02(Vitor dos Santos Souza):
+
+CRIAR OBJETO DE AGENDAMENTO (REF)
+USAR NOTIFICADOR PÓS AGENDAMENTO FEITO
 
 ![Diagrama de Sequência](https://github.com/eduardomarui/SOLUSAUDE/assets/114262770/68123aa7-b5f6-4b1b-b583-984104eebcf9)
 
