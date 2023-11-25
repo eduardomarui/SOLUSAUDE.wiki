@@ -1,10 +1,6 @@
 Para o CSU01(Eduardo Marui de Camargo):
-
-INVÉS DO EMAIL NOTIFICADOR 
-FORMULARIO NAO EH OBJETO E SIM O QUE ESTA POR TRAS DELE 
-VERIFICAR SE TEM API OU OUTRA ENTIDADE QUE VALIDA CREDENCIAIS (DATA SUS??)
-
-![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/e3d78a04-c811-4ef2-a048-38dd31f80345)
+Afiliar-se ao serviço
+![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/c519b9ae-362d-4717-9d20-05665dc867c2)
 
 Para o CSU02(Vitor dos Santos Souza):
 
