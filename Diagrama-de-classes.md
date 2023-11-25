@@ -1,1 +1,1 @@
-![Image 09-10-23 at 23 03](https://github.com/eduardomarui/SOLUSAUDE/assets/114262770/7da31129-884a-4d38-a7f0-24698545459e)
+![image](https://github.com/eduardomarui/SOLUSAUDE/assets/105756443/86954a7e-c403-44d3-9902-4d54f6e9fd7c)
